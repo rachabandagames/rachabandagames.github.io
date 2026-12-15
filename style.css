@@ -6,3 +6,4 @@ p{margin:0 0 14px}.mut{color:var(--mut)}.tag{color:var(--gold);font-size:19px;ma
 a{color:var(--gold)}.card{display:flex;gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
 .card img{width:72px;height:72px;border-radius:16px;flex:none}.card strong{font-family:Georgia,"Noto Serif",serif;font-size:22px}
 footer{margin-top:48px;font-size:14px;color:var(--mut)}
+.logo{width:180px;height:auto;display:block;margin:0 0 8px -12px}
